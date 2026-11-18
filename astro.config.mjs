@@ -29,6 +29,8 @@ export default defineConfig({
     icon({
       iconDir: 'src/assets/icons',
     }),
-    sitemap(),
+    sitemap({
+      filter: page => !page.includes('/hummingbird'),
+    }),
   ],
 });

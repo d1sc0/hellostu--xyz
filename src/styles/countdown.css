@@ -1,0 +1,153 @@
+/* Styles for the Countdown component (BEM + Mobile-first) */
+
+.countdown {
+  margin: 2.5rem 0;
+  padding: 2rem 1.25rem;
+  background: var(--color-line);
+  border: 2px dashed var(--color-text);
+  border-radius: 1.25rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.countdown__header {
+  margin-bottom: 1.5rem;
+}
+
+.countdown__title {
+  margin: 0;
+  font-family: 'Gochi Hand', cursive;
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--color-accent);
+  line-height: 1.2;
+}
+
+.countdown__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  align-items: stretch;
+}
+
+.countdown__grid[hidden] {
+  display: none;
+}
+
+.countdown__unit {
+  background: var(--color-page);
+  border-radius: 1rem;
+  padding: 1.25rem 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border: 1px solid rgba(50, 2, 31, 0.08);
+}
+
+.countdown__sep {
+  display: none;
+}
+
+.countdown__value {
+  font-family: 'Lexend Variable', 'Lexend', sans-serif;
+  font-size: clamp(2.75rem, 12vw, 4.25rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text);
+  margin-bottom: 0.35rem;
+}
+
+.countdown__unit--seconds .countdown__value {
+  color: var(--color-accent);
+}
+
+.countdown__label {
+  font-family: 'Gochi Hand', cursive;
+  font-size: 1.35rem;
+  line-height: 1.1;
+  color: var(--color-text);
+  opacity: 0.85;
+  letter-spacing: 0.02em;
+}
+
+.countdown__completed {
+  padding: 2rem 1rem;
+  background: var(--color-page);
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.countdown__completed[hidden] {
+  display: none;
+}
+
+.countdown__completed-text {
+  margin: 0;
+  font-family: 'Lexend Variable', 'Lexend', sans-serif;
+  font-size: clamp(2rem, 8vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--color-accent);
+}
+
+.countdown__footer {
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--color-text);
+  opacity: 0.75;
+}
+
+@media (min-width: 768px) and (orientation: landscape) {
+  .countdown {
+    padding: 2.75rem 2.25rem;
+  }
+
+  .countdown__title {
+    font-size: 2.4rem;
+  }
+
+  .countdown__grid {
+    grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  .countdown__unit {
+    padding: 1.6rem 1rem 1.25rem;
+  }
+
+  .countdown__sep {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.75rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--color-accent);
+    opacity: 0.65;
+    padding-bottom: 1.4rem;
+    user-select: none;
+  }
+
+  .countdown__value {
+    font-size: clamp(3.25rem, 5.5vw, 4.75rem);
+  }
+
+  .countdown__label {
+    font-size: 1.5rem;
+  }
+
+  .countdown__completed {
+    padding: 3rem 2rem;
+  }
+}

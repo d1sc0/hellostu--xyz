@@ -1,0 +1,18 @@
+---
+import MarkdownPageLayout from '../layouts/MarkdownPageLayout.astro';
+import { getEntry, render } from 'astro:content';
+
+const hummingbird = await getEntry('pages', 'hummingbird');
+const { Content } = hummingbird ? await render(hummingbird) : { Content: null };
+const pageMeta = {
+  title: hummingbird?.data.title || 'hummingbird',
+  description: hummingbird?.data.description || 'Countdown timer.',
+  noindex: hummingbird?.data.noindex ?? true,
+};
+---
+
+<MarkdownPageLayout frontmatter={hummingbird?.data} pageMeta={pageMeta}>
+  <div class="hummingbird-page-content">
+    {Content && <Content />}
+  </div>
+</MarkdownPageLayout>

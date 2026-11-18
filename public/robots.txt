@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /hummingbird
 
 Sitemap: https://hellostu.xyz/sitemap-index.xml

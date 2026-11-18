@@ -38,6 +38,7 @@ const pages = defineCollection({
     pubDate: z.date().optional(),
     description: z.string().optional(),
     featureImage: z.string().optional(),
+    noindex: z.boolean().optional(),
     body: z.string().optional(),
   }),
 });

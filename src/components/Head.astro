@@ -73,6 +73,7 @@ if (rawTitle) {
 }
 
 const description = frontmatter?.description || pageMeta?.description || '';
+const noindex = Boolean(frontmatter?.noindex || pageMeta?.noindex);
 const socialImageAlt = `${title} social preview image`;
 
 // Canonical Person Entity for Google Knowledge Graph
@@ -210,6 +211,8 @@ if (isPost) {
   <SEO
     title={title}
     description={description}
+    noindex={noindex}
+    nofollow={noindex}
     openGraph={{
       basic: {
         title: title,

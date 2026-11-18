@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-10-23T22:01:34.494Z",
+  "lastSynced": "2026-11-18T18:49:54.326Z",
   "isSeedData": false,
   "collections": [
     {
@@ -21,10 +21,52 @@
       "title": "movies",
       "slug": "movies",
       "path": "movies",
-      "count": 69
+      "count": 71
     }
   ],
   "bookmarks": [
+    {
+      "id": 1910009357,
+      "title": "Argo",
+      "link": "https://www.imdb.com/title/tt1024648/",
+      "domain": "imdb.com",
+      "excerpt": "Acting under the cover of a Hollywood producer scouting a location for a science fiction film, a CIA agent launches a dangerous operation to rescue six Americans in Tehran during the U.S. hostage crisis in Iran in 1979.",
+      "note": "",
+      "type": "video",
+      "cover": "https://m.media-amazon.com/images/M/MV5BM2QyMGUyZTEtMjE4Yi00M2RiLTgwN2QtZDMxZDNiMTFkMTFjXkEyXkFqcGc@._V1_.jpg",
+      "tags": [],
+      "important": false,
+      "created": "2026-11-01T20:42:18.297Z",
+      "lastUpdate": "2026-11-16T18:40:52.453Z",
+      "collection": {
+        "id": 76151988,
+        "title": "movies",
+        "slug": "movies",
+        "path": "movies"
+      },
+      "highlights": []
+    },
+    {
+      "id": 1910009249,
+      "title": "Empire Records",
+      "link": "https://www.imdb.com/title/tt0112950/",
+      "domain": "imdb.com",
+      "excerpt": "Twenty-four hours in the lives of the young employees at Empire Records when they all grow up and become young adults thanks to each other and the manager. They all face the store joining a chain store with strict rules.",
+      "note": "",
+      "type": "video",
+      "cover": "https://m.media-amazon.com/images/M/MV5BOTk1M2Q1NTEtNDk0ZS00OTBkLThkODctZGFjNmRhM2U3YTA5XkEyXkFqcGc@._V1_.jpg",
+      "tags": [],
+      "important": false,
+      "created": "2026-11-01T20:41:55.173Z",
+      "lastUpdate": "2026-11-16T18:40:58.362Z",
+      "collection": {
+        "id": 76151988,
+        "title": "movies",
+        "slug": "movies",
+        "path": "movies"
+      },
+      "highlights": []
+    },
     {
       "id": 1896105808,
       "title": "WarGames (1983)",

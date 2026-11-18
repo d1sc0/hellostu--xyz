@@ -134,40 +134,57 @@ async function generateRecommendations() {
     console.log(
       '[*] Fetching the definitive list of models your API key is authorized to use...',
     );
-    const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models?key=${apiKey}`,
-    );
-    const data = await response.json();
+    const availableModels = [];
+    let pageToken = '';
 
-    if (!response.ok) {
-      throw new Error(
-        data.error?.message || `HTTP ${response.status} ${response.statusText}`,
+    do {
+      const url = new URL(
+        'https://generativelanguage.googleapis.com/v1beta/models',
       );
-    }
+      url.searchParams.set('key', apiKey);
+      url.searchParams.set('pageSize', '1000');
+      if (pageToken) {
+        url.searchParams.set('pageToken', pageToken);
+      }
 
-    if (!data.models) {
-      throw new Error('Connected, but no models array was returned.');
-    }
+      const response = await fetch(url);
+      const data = await response.json();
 
-    const availableModels = data.models.map(m => m.name.replace('models/', ''));
+      if (!response.ok) {
+        throw new Error(
+          data.error?.message ||
+            `HTTP ${response.status} ${response.statusText}`,
+        );
+      }
+
+      if (!data.models) {
+        throw new Error('Connected, but no models array was returned.');
+      }
+
+      for (const m of data.models) {
+        availableModels.push(m.name.replace('models/', ''));
+      }
+      pageToken = data.nextPageToken || '';
+    } while (pageToken);
+
     console.log(
       `[✔] Connection successful! Your key has access to ${availableModels.length} models.`,
     );
 
     const requiredReasoning = config.models.reasoning;
     const requiredEmbedding = config.models.embedding;
+    const missingModels = [requiredReasoning, requiredEmbedding].filter(
+      m => !availableModels.includes(m),
+    );
 
-    if (
-      !availableModels.includes(requiredReasoning) ||
-      !availableModels.includes(requiredEmbedding)
-    ) {
+    if (missingModels.length > 0) {
       console.error(
-        '\n[✖] STOPPING: The requested models are NOT available for your account/region.',
+        `\n[✖] STOPPING: The following requested model(s) are NOT available for your account/region: ${missingModels.join(', ')}`,
       );
-      console.log('\nHere are the models you DO have access to:');
-      availableModels.forEach(m => console.log(`  - ${m}`));
-      console.log(
-        '\nPlease copy one of the embedding models and one of the generative models from the list above, update lines 28 and 31 of this script, and run it again!',
+      console.error('\nHere are the models you DO have access to:');
+      availableModels.forEach(m => console.error(`  - ${m}`));
+      console.error(
+        '\nPlease copy one of the embedding models and one of the generative models from the list above, update src/scripts/recommendations.config.mjs, and run it again!',
       );
       process.exit(1);
     }
