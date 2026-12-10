@@ -1,0 +1,82 @@
+---
+title: 'Artificial Voices: Fun, Useful, and Slightly Terrifying'
+slug: artificial-voices-fun-useful-terrifying
+draft: false
+pubDate: 2026-12-10T02:19:00
+category: Play
+description: 'Playing with artificial character voices in Google AI Studio for a PGDip prototype: why it feels like a glimpse of where digital interaction is heading, why Amazon needs to steal it for Audible, and why the security side is a bit scary.'
+tags:
+  - ai
+  - voice
+  - learning-design
+  - experiment
+  - security
+---
+
+import VoiceReader from '../../components/for_posts/VoiceReader/VoiceReader.astro';
+
+I was messing around in [Google AI Studio](https://aistudio.google.com/) recently for a [PGDip prototype](https://fenbrook-safety-chat.web.app/) - building a little working chat interface where learners could talk through a scenario rather than just clicking through slides.
+
+As part of it, I started playing with artificial voices.
+
+Now, AI voice generation isn't brand new. We've all heard clips online by now, and devices like Siri, Google Home and apps like Gemini have provided more human-sounding speech for some time. What caught me off guard wasn't that the tech exists. It was how absurdly easy it has become for someone like me, essentially a novice, to prompt a bunch of rich, expressive character voices and drop them straight into a working coded prototype in a few hours.
+
+It was a lot of fun, and honestly a little bit terrifying at the same time.
+
+#### When software starts talking back
+
+Hearing a voice talk back to you with natural pacing, pauses and warmth lands completely differently to reading text in a chat box.
+
+A text box still feels like software. You type something in, a cursor blinks, and words appear on a screen. Your brain knows you're poking a machine.
+
+The moment a prototype talks back in a convincing human voice, that mental barrier wobbles a bit. You start reacting to it like you would a real person. In a learning prototype, that's huge - suddenly a dry scenario feels like an actual conversation with a stakeholder, a customer or a colleague. It feels like a small glimpse into the next evolution of digital interaction, where we're not just filling in forms and clicking buttons.
+
+#### Where this gets genuinely useful (and one thing Amazon needs to steal)
+
+Once you realise how easy it is to wire up, it's hard not to start listing places where it could actually be handy:
+
+- **Better asynchronous learning**: Low-stakes practice for tricky conversations - client pushback, coaching, awkward feedback - without needing a facilitator in the room every time. Not just recorded playback, but actual simulated conversation.
+- **Accessibility without the robotic edge**: Interfaces that don't assume everyone wants (or is able) to read walls of text on a screen.
+- **Fixing my Audible library**: Okay, this one is purely selfish, but I really need Amazon to pick this up. There are so many books I've wanted to listen to in the Audible app where the narrator's voice just grates on me after ten minutes. Being able to pick your own narrator voice - imagine giving basically any book the Stephen Fry touch - would rescue half my wishlist overnight.
+
+#### The frightening bit
+
+Still, it does give you pause. That exact same zero-barrier accessibility cuts both ways.
+
+When I sat back and looked at what I'd just cobbled together as a novice tinkering on a coursework prototype, the obvious question popped into my head: _if I can do this in a few hours with a browser tab and a few prompts, what are the baddies going to do with it?_
+
+When convincing voices come with next to no technical friction, it's a gift for deepfakes, social engineering and identity fraud scams. We're not talking about a state-sponsored lab with a supercomputer anymore - we're talking about anyone with an internet connection and a little bit of knowledge being able to spin up a believable voice to spoof a colleague, a bank or a family member.
+
+#### Good and evil
+
+Any type of technology - whether it's the printing press, the wheel or the ability to create fire - has the capacity for both good and evil.
+
+I guess for the moment I'm focussed on how it can be used for good. To test it out properly (and have a bit of fun with it), I've created a couple of mp3 recordings of this post being read out in different voices to give you an idea. Check those out below.
+
+<VoiceReader
+  title="Listen to this post"
+  subtitle="Pick a custom AI voice to hear it read aloud:"
+  tracks={[
+    {
+      id: 'hellosteve',
+      label: 'HelloSteve',
+      src: '/audio/artificial-voices-fun-useful-terrifying/hellosteve.mp3',
+    },
+    {
+      id: 'hellosarah',
+      label: 'HelloSarah',
+      src: '/audio/artificial-voices-fun-useful-terrifying/hellosarah.mp3',
+    },
+    {
+      id: 'hellosimon',
+      label: 'HelloSimon',
+      src: '/audio/artificial-voices-fun-useful-terrifying/hellosimon.mp3',
+    },
+  ]}
+/>
+
+#### Some interesting reads on this topic...
+
+- [**My Predictions for Conversation Design: 2026 and Beyond**](https://www.conversationdesigninstitute.com/blog/predictions-for-conversation-design-2026-and-beyond) (Conversation Design Institute) - A 2026 look at how conversational and voice interfaces are moving from rigid scripts into multimodal, adaptive interaction.
+- [**Learning Through Simulation: Counselor Trainees' Interactions with ChatGPT as a Client**](https://pmc.ncbi.nlm.nih.gov/articles/PMC12730025/) (PMC / *Behavioral Sciences*, Dec 2025) - A study on using AI-simulated clients so learners can practise tricky conversations in a low-stakes space.
+- [**'Help! I need money. It's an emergency': your child's voicemail that could be a scam**](https://www.theguardian.com/money/2025/dec/21/ai-cloned-voicemail-scam-criminals-fraud) (The Guardian, Dec 2025) - A sobering piece on how scammers are already using short AI-cloned voice clips for identity fraud.

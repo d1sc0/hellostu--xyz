@@ -288,6 +288,23 @@
       "justificationAlt": "Hark! Unclog yer ears and listen to this windy audio dispatch I howled from those very ramparts, spinning tales of a hundred parkruns and rich feastin' ⚓."
     }
   ],
+  "artificial-voices-fun-useful-terrifying": [
+    {
+      "id": "the-mathematician-and-the-storyteller",
+      "justification": "A look under the hood at how I wrestled with the Gemini API to build the recommendation engine for this site. Expect amateur coding struggles, vector maths, and a completely unnecessary pirate mode 🏴‍☠️.",
+      "justificationAlt": "Now that those uncanny phantom voices haven't dragged ye under, sail along to see how I harnessed dark arithmetic and slippery storytellers to navigate this digital vessel 🏴‍☠️"
+    },
+    {
+      "id": "blooms-the-broken-staircase",
+      "justification": "Wrestling with my PGDip coursework again, looking at how AI flips traditional learning pyramids on their head and why we desperately need to protect the messy human thinking behind the slick outputs.",
+      "justificationAlt": "Plug yer ears against those siren voices for a spell, and watch me show how these mechanical sea-monsters be smashing our ancient maps and turning proper crew training upside down ⚓"
+    },
+    {
+      "id": "weeknote-swipe-right",
+      "justification": "Stepping away from code for some unfiltered real-world chaos—featuring coastal walks in Cornwall, turning 45, and my terrifyingly humbled dive into the weird world of online dating 🤦‍♂️.",
+      "justificationAlt": "Stow those phantom voices and chart a course for Cornish shores, where I braved digital sea-creatures and searched for love among endless waves of paddleboarders 🏴‍☠️."
+    }
+  ],
   "back-to-school": [
     {
       "id": "weeknote-london-calling",
@@ -295,9 +312,9 @@
       "justificationAlt": "Stow those dusty schoolbooks, ye scallywags! Sail with me into the belly of the beast, where I battled cursed iron carriages to share grog with the mainland crew 🏴‍☠️"
     },
     {
-      "id": "2-running-around",
-      "justification": "Speaking of boundaries, I've been trying to find mine out on the trails. Here’s a candid look at my return to running, complete with some precarious camera work and a very grumpy self-portrait 🏃‍♂️.",
-      "justificationAlt": "To stay ahead of the hangman's rope, I've been sprinting up rocky cliffs like a madman, though the winded portrait I snapped looks grumpier than a wet barnacle ⚓"
+      "id": "artificial-voices-fun-useful-terrifying",
+      "justification": "What happened when I tinkered with voice AI for my PGDip prototype, and why hearing software talk back with convincing warmth feels equal parts brilliant and slightly unsettling.",
+      "justificationAlt": "Cast yer eyes upon the magical sirens I conjured from Google’s spellbook! These vocal phantoms serenade ye right sweetly, though their silver tongues carry a dark, treacherous sting 🏴‍☠️"
     },
     {
       "id": "holiday-time",
@@ -312,14 +329,14 @@
       "justificationAlt": "Leave those scurvy puppies behind and cast off for a treacherous voyage to London, where broken iron-carriages and office plunder tested this old captain’s resolve ⚓."
     },
     {
+      "id": "artificial-voices-fun-useful-terrifying",
+      "justification": "A look at what happened when I put down the theory books and started tinkering with conversational AI voices for my studies—building a quick prototype that felt equal parts brilliant and slightly terrifying 🎙️.",
+      "justificationAlt": "Stow those puppy treats, shipmate, and lend an ear! We’re steering straight into strange waters where mechanical phantoms mimic human voices—a marvel for storytelling, but ripe for dark sea-scams 🏴‍☠️."
+    },
+    {
       "id": "curation-for-the-curious",
       "justification": "I got fed up with algorithmic noise, so I've been swapping out the junk food media for underground radio, quiet RSS feeds, and a properly curated digital diet 🎧.",
       "justificationAlt": "Tired of jumping like a trained hound to every ringing bell? Kick those mechanical siren-algorithms overboard and steer your own vessel toward hand-picked treasures for the soul ⚓."
-    },
-    {
-      "id": "15-geometry",
-      "justification": "I’ve been pondering our obsession with shuffling organisational 'boxes and wires' instead of nurturing actual human culture, while also trying to justify a shiny new camera upgrade 📷.",
-      "justificationAlt": "Charting a course through treacherous bureaucratic waters requires more than carrots, matey; cast your spyglass this way to see how we navigate the rigid, boxy structures of modern fleets 🏴‍☠️."
     }
   ],
   "blogging-about-not-blogging": [
@@ -346,9 +363,9 @@
       "justificationAlt": "Shiver me inkwell! Set yer sights on me treacherous logbook of surviving postgraduate academia, where navigating cash-strapped university politics feels dangerously like me daily naval battles 🏴‍☠️."
     },
     {
-      "id": "the-mathematician-and-the-storyteller",
-      "justification": "I decided to test out these AI mechanics on my own blog by pairing vector maths with Gemini to generate post recommendations. Expect amateur coding struggles, storyteller prompts, and a hidden pirate mode 🏴‍☠️",
-      "justificationAlt": "Set yer spyglass on how I tamed black code magic and vector charts to forge an automated, tale-spinning mechanical parrot for navigating me digital garden 🏴‍☠️."
+      "id": "artificial-voices-fun-useful-terrifying",
+      "justification": "I spent an evening tinkering with AI character voices for a coursework prototype, reflecting on why software talking back feels brilliant for learning practice, great for audiobooks, and slightly unsettling for security 🎙️",
+      "justificationAlt": "Cast yer deadlights upon me strange dabbling with vocal sorcery, where coaxing lifelike speech from digital iron proved both bloody magnificent and deeply terrifying 🏴‍☠️."
     },
     {
       "id": "curation-for-the-curious",
@@ -567,9 +584,9 @@
       "justificationAlt": "Clamber aboard and pry open me personal logbook, ye scallywag, to glimpse a hectic week of dodging the smoky herbs, sketching secret wiki maps, and celebrating family treasures ⚓."
     },
     {
-      "id": "tgf-data-dive",
-      "justification": "I spent a weekend trying to write a script to scrape and analyse our local parkrun results. It took a fair bit of trial and error, but the findings were surprisingly lovely 🏃.",
-      "justificationAlt": "Lay yer eyes on these strange navigation charts, matey, where I’ve plotted the frenzied foot-races of Dorset's finest landlubbers sprinting across the fields as if dodging the navy ⚓."
+      "id": "artificial-voices-fun-useful-terrifying",
+      "justification": "A bit of practical tinkering where I built expressive AI voices into a learning prototype for my coursework. Have a listen to the audio clips and decide whether you find them brilliant or slightly creepy 🎙️.",
+      "justificationAlt": "Steer yer spyglass toward me dark experiments in vocal sorcery, where mechanical parrots talk back with convincing human warmth! 'Tis a glorious treasure, yet a fair bit terrifying 🏴‍☠️."
     },
     {
       "id": "curation-for-the-curious",

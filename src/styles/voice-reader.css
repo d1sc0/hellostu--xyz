@@ -1,0 +1,101 @@
+/* Styles for the VoiceReader component (BEM + Mobile-first) */
+
+.voice-reader {
+  margin: 2rem 0;
+  padding: 1.25rem;
+  background: var(--color-line);
+  border: 1px solid rgba(50, 2, 31, 0.14);
+  border-radius: 1rem;
+}
+
+.voice-reader__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.voice-reader__title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.voice-reader__subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  opacity: 0.78;
+}
+
+.voice-reader__voices {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.voice-reader__voice-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding: 0.65rem 0.85rem;
+  background: var(--color-page);
+  color: var(--color-text);
+  border: 1.5px solid rgba(50, 2, 31, 0.15);
+  border-radius: 0.65rem;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+}
+
+.voice-reader__voice-btn:hover {
+  border-color: var(--color-accent);
+}
+
+.voice-reader__voice-btn[aria-pressed='true'] {
+  border-color: var(--color-accent);
+  background: var(--color-page);
+  box-shadow: 0 0 0 1px var(--color-accent);
+}
+
+.voice-reader__voice-name {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.voice-reader__voice-desc {
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+.voice-reader__player-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.voice-reader__audio {
+  width: 100%;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+}
+
+.voice-reader__status {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+@media (min-width: 768px) and (orientation: landscape) {
+  .voice-reader {
+    padding: 1.5rem;
+  }
+
+  .voice-reader__voices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

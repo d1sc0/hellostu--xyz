@@ -1,0 +1,114 @@
+---
+import '../../../styles/voice-reader.css';
+
+export interface VoiceTrack {
+  id: string;
+  label: string;
+  description?: string;
+  voice?: string;
+  src: string;
+}
+
+interface Props {
+  title?: string;
+  subtitle?: string;
+  tracks: VoiceTrack[];
+}
+
+const {
+  title = 'Listen to this post',
+  subtitle = 'Pick a Gemini AI character voice to hear it read aloud:',
+  tracks = [],
+} = Astro.props;
+
+const initialTrack = tracks[0];
+const instanceId = `voice-reader-${Math.random().toString(36).slice(2, 9)}`;
+---
+
+{
+  tracks.length > 0 && initialTrack && (
+    <aside class="voice-reader" id={instanceId} aria-label={title}>
+      <div class="voice-reader__header">
+        <p class="voice-reader__title">🔊 {title}</p>
+        {subtitle && <p class="voice-reader__subtitle">{subtitle}</p>}
+      </div>
+
+      <div class="voice-reader__voices" role="group" aria-label="Voice options">
+        {tracks.map((track, idx) => (
+          <button
+            type="button"
+            class="voice-reader__voice-btn"
+            data-voice-src={track.src}
+            data-voice-label={track.label}
+            data-voice-name={track.voice || ''}
+            aria-pressed={idx === 0 ? 'true' : 'false'}
+          >
+            <span class="voice-reader__voice-name">{track.label}</span>
+            {track.description && (
+              <span class="voice-reader__voice-desc">{track.description}</span>
+            )}
+          </button>
+        ))}
+      </div>
+
+      <div class="voice-reader__player-wrap">
+        <audio
+          class="voice-reader__audio"
+          controls
+          preload="metadata"
+          src={initialTrack.src}
+        >
+          Your browser does not support the audio element.
+        </audio>
+        <p class="voice-reader__status" aria-live="polite">
+          Selected: <strong>{initialTrack.label}</strong>
+          {initialTrack.voice ? ` (${initialTrack.voice})` : ''}
+        </p>
+      </div>
+    </aside>
+  )
+}
+
+<script is:inline define:vars={{ instanceId }}>
+  (() => {
+    const root = document.getElementById(instanceId);
+    if (!root) return;
+
+    const audio = root.querySelector('.voice-reader__audio');
+    const status = root.querySelector('.voice-reader__status');
+    const buttons = Array.from(
+      root.querySelectorAll('.voice-reader__voice-btn'),
+    );
+
+    if (!audio || buttons.length === 0) return;
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextSrc = btn.getAttribute('data-voice-src');
+        const nextLabel = btn.getAttribute('data-voice-label') || '';
+        const nextVoice = btn.getAttribute('data-voice-name') || '';
+
+        if (!nextSrc || audio.getAttribute('src') === nextSrc) return;
+
+        const wasPlaying = !audio.paused && !audio.ended;
+
+        buttons.forEach((b) =>
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'),
+        );
+
+        audio.setAttribute('src', nextSrc);
+        audio.load();
+
+        if (status) {
+          status.innerHTML = `Selected: <strong>${nextLabel}</strong>${
+            nextVoice ? ` (${nextVoice})` : ''
+          }`;
+        }
+
+        if (wasPlaying) {
+          audio.play().catch(() => {});
+        }
+      });
+    });
+  })();
+</script>
