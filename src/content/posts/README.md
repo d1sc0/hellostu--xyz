@@ -18,6 +18,7 @@ _Public sector change, learning design, consulting craft, and unpicking messy sy
   - **Governance by subtraction**: Figuring out what useless reports, committees, and sign-offs we can actually bin off instead of piling on new ceremonies.
   - **Teams as the unit of delivery**: Getting a small, cross-functional group to own a problem together, rather than chucking work over silo walls.
   - **Iteration over big reveals**: Doing the thinking out loud, showing messy work early, and delivering small, real slices of value rather than hiding behind an 80-page slide deck.
+  - **Test and iterate cycles**: Reframing "testing" from a scary pass/fail exam into a normal learning habit (connecting agile delivery, Kolb's experiential cycle, *Plan, Do, Review*, and the Cabinet Office's *Test, Learn and Grow* programme).
 - **Format**: Practical, grounded essay.
 - **Status**: Up next.
 
@@ -89,3 +90,15 @@ _Music, photography, drumming, side projects, and other fun distractions._
   - **Keeping the web personal**: Small experiments as a way to keep learning without pressure.
 - **Format**: Short indie-web / side-project note.
 - **Status**: Idea.
+
+### 8. AI Voices: Fun, Useful, and Slightly Terrifying
+- **Category**: Play
+- **Angle**: Building a chat prototype for the PGDip using AI voices in Google AI Studio - and the weird mix of excitement and dread that comes with it. A glimpse into the next evolution of digital interaction, paired with a very real worry about what happens when convincing voices become trivial to spin up.
+- **Key bits to cover**:
+  - **The prototype experience**: What it felt like hearing a learning prototype talk back naturally, and why voice hits completely differently to text in a chat box.
+  - **Zero-barrier accessibility**: Not a brand-new capability, but being able as a novice to quickly prompt rich character voices and embed them straight into a coded working prototype - and how fast that bar is dropping.
+  - **The upside**: Endless possibilities for accessible interfaces, realistic roleplay, and low-stakes practice for tricky conversations.
+  - **The frightening side (security & fraud)**: If a novice can spin up a convincing voice in an afternoon prototype, bad actors can abuse the exact same accessibility for deepfakes, social engineering, and identity fraud scams.
+  - **Interactive widget idea**: Pre-generate 2-3 character voice recordings of the post (or an excerpt) via Gemini TTS and embed an audio player widget with a voice selector right in the post.
+- **Format**: Tech / learning design reflection (with interactive voice-reader widget).
+- **Status**: Idea / scoping out.
