@@ -31,9 +31,9 @@ What hasn't changed is my passion for public services and the people who run the
 
 #### Work I'm proud of
 
-![Early FutureGov MacBook with a FutureGov sticker, an astronaut-unicorn sticker, and a toy stegosaurus on the desk](../../assets/images/futuregov-laptop.jpg#full)
-
 I'll always remember my time in Hackney really fondly. The work we did in Benefits and Housing Needs felt genuinely special and impactful. A lot of it struggled to scale beyond the pandemic, the cyber attack, and changes to leadership at the council, which, even from the outside, was a little tough to watch. Even so, in our time there we saw tangible benefits from the products and service changes we helped design and implement alongside council officers - and just as importantly, shifts in the mindsets of the staff in the services we worked with.
+
+![Early FutureGov MacBook with a FutureGov sticker, an astronaut-unicorn sticker, and a toy stegosaurus on the desk](../../assets/images/futuregov-laptop.jpg#full)
 
 One of the things I'm most proud of in our work is not just doing the work, but sharing how we work with other people. It's a two-way street, too - I've learnt a fair bit from some of our clients.
 
