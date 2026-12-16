@@ -21,7 +21,7 @@ Every couple of years since then, there have been many massive shifts. The compa
 
 #### What's changed, and what hasn't
 
-Scale is the obvious thing to point at. Going from a 25-person band of militantly optimistic rebels to what is now TPXimpact (over 500 people) changes how everything feels. I guess my prior employment in public service had prepared me for working in larger organisations, though that in itself has brought an interesting challenge: holding onto agility whilst bringing rigour and consistent practice as the lines of communication blur. "[Minimal Viable Bureaucracy](https://medium.com/@jukesie/sloganeering-for-stickers-500d0c528b5b)", as one of my Jukesie-designed stickers reminds me.
+Scale is the obvious thing to point at. Going from a 25-person band of militantly optimistic rebels to what is now TPXimpact (over 500 people) changes how everything feels. I guess the previous 16 years working within public service had prepared me for working in larger organisations, though that in itself has brought an interesting challenge: holding onto agility whilst bringing rigour and consistent practice as the lines of communication blur. "[Minimal Viable Bureaucracy](https://medium.com/@jukesie/sloganeering-for-stickers-500d0c528b5b)", as one of my Jukesie-designed stickers reminds me.
 
 The pandemic also pushed a lot of our work remote, which I still have a love-hate relationship with. And while Hackney was a client I ended up working with quite a bit over the years, much more of our work these days sits in central government rather than local government.
 
