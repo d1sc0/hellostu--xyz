@@ -33,6 +33,23 @@
       "justificationAlt": "To escape those pesky sky-lanterns, a captain must run nimble and light. See how I tossed my heavy ballast overboard and marched a thousand leagues to reclaim my pirate swagger ⚓."
     }
   ],
+  "10-years-on-the-job": [
+    {
+      "id": "weeknote-london-calling",
+      "justification": "For a more candid snapshot of day-to-day life, I reflected on stepping back into our London office after months away—complete with absurd train delays, catching up with good friends, and a little website tinkering ☕️.",
+      "justificationAlt": "Shiver me timbers, a decade of raiding public service be just the warm-up! Set sail for me next logbook to hear of cursed iron trains, London port reunions, and fine mess-deck tacos 🏴‍☠️."
+    },
+    {
+      "id": "one-year-lighter",
+      "justification": "Away from client work, I took a slightly nerdy look into my step data and running stats to reflect on how simple daily habits kept me mentally afloat through a period of big personal change 🏃.",
+      "justificationAlt": "Cast yer eye upon me charts to see how I jettisoned three stone of heavy ballast, marched a thousand leagues, and beat the war drums to outrun the storm ⚓."
+    },
+    {
+      "id": "bye-bye-flickr",
+      "justification": "I spent a quiet weekend digging through thousands of forgotten photos to rescue my old archive, reflecting on the platform where I first properly learnt to use a camera 📷.",
+      "justificationAlt": "Now stow yer heavy public-service ledgers and voyage toward me scuttled digital vault, where I rescued three thousand stolen glass portraits from the cloud depths before sinking the old platform for good 🏴‍☠️."
+    }
+  ],
   "11-panda": [
     {
       "id": "3-skip-intro",
@@ -618,14 +635,14 @@
       "justificationAlt": "Having lightened me vessel, 'tis time to flee the Navy on foot! Follow me muddy tracks as I scale the hills and scramble to prop me spyglass on a fence post 🏴‍☠️"
     },
     {
+      "id": "10-years-on-the-job",
+      "justification": "While getting outside kept my head clear, having a steady anchor at work mattered just as much. I spent some time looking back on a decade in public service consulting—and quietly magpieing skills from brilliant colleagues along the way.",
+      "justificationAlt": "With me hull trimmed of excess ballast, step aboard me flagship to hear how I survived a whole decade of plundering wisdom alongside the finest scallywags in public service 🏴‍☠️"
+    },
+    {
       "id": "46-before-46",
       "justification": "Putting those daily steps to the test by plotting a rather ambitious 46km wander for my birthday. I’m hoping to coax a few friendly faces along to keep this stubborn git company.",
       "justificationAlt": "Ready your sea legs and join me landing party! Now that me ballast is cleared, I’m press-ganging a crew to march forty-six brutal kilometres across the cliffs of Portland for birthday plunder 🏴‍☠️"
-    },
-    {
-      "id": "weeknote-london-calling",
-      "justification": "I decided to test my fragile new routine with a trip back to the London office, which quickly dissolved into a twelve-hour train nightmare. Still, those real-life catch-ups made it entirely worth the grief ☕.",
-      "justificationAlt": "Me lighter vessel was immediately tested by the cursed iron krakens of the mainland! Chart a course into the tempest of me chaotic quest to invade the bustling port of London ⚓."
     }
   ],
   "rambling-man": [

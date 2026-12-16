@@ -4,7 +4,7 @@ A home for half-baked thoughts, ideas, and post drafts across Work, Rest, and Pl
 
 When starting a new post, drop a markdown file straight into `src/content/posts/` with `draft: true` in the frontmatter (e.g. `src/content/posts/my-post-slug.md`). That way it shows up with the draft badge while running `npm run dev` locally, but stays safely hidden from the live site until it's ready.
 
-_Last updated: 9th December 2026_
+_Last updated: 16th December 2026_
 
 ## 💼 Work
 
@@ -22,33 +22,13 @@ _Public sector change, learning design, consulting craft, and unpicking messy sy
 - **Format**: Practical, grounded essay.
 - **Status**: Up next.
 
-### 2. 10 Years at TPXimpact
-- **Category**: Work
-- **Angle**: A proper milestone reflection on hitting a decade in one place - without turning it into a LinkedIn humblebrag. Looking at how the consultancy, the public sector landscape, and my own role have evolved over ten years.
-- **Key bits to cover**:
-  - **Staying put in a restless industry**: What keeps work interesting across ten years of mergers, rebrands, and shifting priorities.
-  - **How the craft has changed**: Moving from earlier delivery roles into learning design, systems thinking, and helping teams work differently.
-  - **What I'd tell myself ten years ago**: A few honest lessons on pacing yourself, picking your battles, and what actually matters in client work.
-- **Format**: Personal career reflection.
-- **Status**: Idea / scoping out.
-
-### 3. Using AI to Make Asynchronous Learning Actually Work
-- **Category**: Work
-- **Angle**: A follow-on from *Bloom's: The Broken Staircase*. Most asynchronous learning ends up as a lonely PDF or a flat video with a multiple-choice quiz bolted onto the end. Exploring how AI could act as a patient tutor or Socratic sounding board rather than just a content generator.
-- **Key bits to cover**:
-  - **Fixing the lonely-learner problem**: Using AI for low-stakes practice, roleplay, or challenging assumptions when there isn't a facilitator in the room.
-  - **Active friction over passive consumption**: Designing prompts and guardrails so the AI asks better questions instead of handing over the answer.
-  - **Where human tutors still matter**: What stays firmly in the human column (context, empathy, reading the room, and real peer debate).
-- **Format**: Learning design essay / PGDip reflection.
-- **Status**: Idea / scoping out.
-
 ---
 
 ## 🛋️ Rest
 
 _Life updates, headspace, downtime, and keeping anxiety in check._
 
-### 4. Christmas (and Actually Switching Off)
+### 2. Christmas (and Actually Switching Off)
 - **Category**: Rest
 - **Angle**: Winding down for Christmas after a busy run of work and PGDip deadlines. What a proper festive break looks like when you deliberately step away from Slack, client work, and coursework.
 - **Key bits to cover**:
@@ -57,7 +37,7 @@ _Life updates, headspace, downtime, and keeping anxiety in check._
 - **Format**: Short personal / seasonal reflection.
 - **Status**: Timely / December idea.
 
-### 5. Comfort Watches & Brain-Off Media
+### 3. Comfort Watches & Brain-Off Media
 - **Category**: Rest
 - **Angle**: Inspired by the classic films piling up in the `movies` Raindrop collection (*Local Hero*, *Chef*, *The Secret Life of Walter Mitty*, 80s/90s staples) - what you actually reach for when your brain is cooked after a long week.
 - **Key bits to cover**:
@@ -72,7 +52,7 @@ _Life updates, headspace, downtime, and keeping anxiety in check._
 
 _Music, photography, drumming, side projects, and other fun distractions._
 
-### 6. Shooting Headshots
+### 4. Shooting Headshots
 - **Category**: Play
 - **Angle**: Sharing some of the images from shooting headshots, alongside notes on how the session went - both the technical kit/lighting choices and the human side of portrait photography.
 - **Key bits to cover**:
@@ -82,7 +62,7 @@ _Music, photography, drumming, side projects, and other fun distractions._
 - **Format**: Photo-led post with short behind-the-scenes notes.
 - **Status**: Up next (shooting tomorrow!).
 
-### 7. Small Widgets for an Audience of One
+### 5. Small Widgets for an Audience of One
 - **Category**: Play
 - **Angle**: Inspired by tinkering on small personal features for the site (like the Hummingbird countdown component or Raindrop sync) - why building tiny, low-stakes things just for yourself is a nice antidote to serious work projects.
 - **Key bits to cover**:
