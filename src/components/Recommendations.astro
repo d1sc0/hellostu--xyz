@@ -54,7 +54,13 @@ const getPirateCategory = (category) => {
       <ul class="recommendations__list">
         {relatedPosts.map(({ post, justification, justificationAlt }) => (
           <li class="recommendations__item">
-            <a href={`/posts/${post.id}/`} class="recommendations__link">
+            <a
+              href={`/posts/${post.id}/`}
+              class="recommendations__link"
+              data-umami-event="recommendation-click"
+              data-umami-event-from={currentSlug}
+              data-umami-event-to={post.id}
+            >
               <strong>{post.data.title}</strong>
             </a>
             {post.data.category && (

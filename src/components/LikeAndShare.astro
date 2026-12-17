@@ -31,6 +31,9 @@ const hasDiscussion = Boolean(blueskyUrl || linkedinUrl);
               class="like-share__discussion-link"
               target="_blank"
               rel="noopener noreferrer"
+              data-umami-event="discussion-click"
+              data-umami-event-platform="bluesky"
+              data-umami-event-post={currentSlug}
             >
               Reply on Bluesky
             </a>
@@ -44,6 +47,9 @@ const hasDiscussion = Boolean(blueskyUrl || linkedinUrl);
               class="like-share__discussion-link"
               target="_blank"
               rel="noopener noreferrer"
+              data-umami-event="discussion-click"
+              data-umami-event-platform="linkedin"
+              data-umami-event-post={currentSlug}
             >
               {blueskyUrl
                 ? 'join the conversation on LinkedIn'
@@ -62,6 +68,8 @@ const hasDiscussion = Boolean(blueskyUrl || linkedinUrl);
       id="like-btn"
       aria-label="Like this post"
       aria-pressed="false"
+      data-umami-event="post-like"
+      data-umami-event-post={currentSlug}
       disabled
     >
       <svg
@@ -85,6 +93,8 @@ const hasDiscussion = Boolean(blueskyUrl || linkedinUrl);
       class="like-share__btn like-share__btn--share"
       id="share-btn"
       aria-label="Share this post"
+      data-umami-event="post-share"
+      data-umami-event-post={currentSlug}
     >
       <svg
         class="like-share__icon like-share__icon--share"

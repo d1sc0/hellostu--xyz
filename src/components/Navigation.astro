@@ -72,6 +72,9 @@ import { Icon } from 'astro-icon/components';
                           id={
                             link.icon === 'moon' ? 'darkmode-toggle' : undefined
                           }
+                          data-umami-event={
+                            link.icon === 'rss' ? 'rss-click' : undefined
+                          }
                         >
                           <Icon name={link.icon} class="nav-icon" />
                         </a>

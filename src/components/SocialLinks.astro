@@ -49,6 +49,8 @@ const filteredLinks =
           rel="me"
           aria-label={link.aria ?? `link to ${link.label ?? link.icon}`}
           data-edge-spacing={edgeSpacing}
+          data-umami-event="social-click"
+          data-umami-event-platform={link.icon}
           style={`--social-links-size:${iconSize};--social-links-gap:${spacing};--social-links-edge-space:${edgeSpacingAmount};`}
         >
           <Icon name={link.icon} />
@@ -63,6 +65,8 @@ const filteredLinks =
         rel="me"
         aria-label={link.aria ?? `link to ${link.label ?? link.icon}`}
         data-edge-spacing={edgeSpacing}
+        data-umami-event="social-click"
+        data-umami-event-platform={link.icon}
         style={`--social-links-size:${iconSize};--social-links-gap:${spacing};--social-links-edge-space:${edgeSpacingAmount};`}
       >
         <Icon name={link.icon} />

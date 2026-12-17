@@ -34,6 +34,7 @@ const fallbackText = `${user} [at] ${domain.replace('.', ' [dot] ')}`;
   data-d={encodedDomain}
   data-s={encodedSubject}
   data-l={encodedLabel}
+  data-umami-event="email-click"
   aria-label={`Send an email to ${user} at ${domain.replace('.', ' dot ')}`}
 >
   {showIcon && <Icon name="envelope" class="obfuscated-email__icon" aria-hidden="true" />}
