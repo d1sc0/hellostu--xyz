@@ -11,6 +11,7 @@ tags:
   - work
   - public-service
   - reflection
+linkedinUrl: https://lnkd.in/p/eNvJDyeV
 ---
 
 So in the last couple of weeks I hit my 10-year work anniversary at [TPXimpact](https://www.tpximpact.com/). That feels like quite a long stint in the world of consulting, and a good reason to reflect.
