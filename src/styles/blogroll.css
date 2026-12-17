@@ -1,0 +1,141 @@
+/* Styles for the Blogroll component (BEM + Mobile-first) */
+
+.blogroll {
+  margin: 1.5rem 0 2.5rem;
+}
+
+.blogroll__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.blogroll__count {
+  margin: 0;
+}
+
+.blogroll__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.blogroll__sort-label {
+  font-size: 0.82rem;
+  opacity: 0.75;
+  margin-right: 0.15rem;
+}
+
+.blogroll__sort-btn {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-page);
+  border: 1px solid rgba(50, 2, 31, 0.16);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.blogroll__sort-btn:hover {
+  border-color: var(--color-accent);
+}
+
+.blogroll__sort-btn[aria-pressed='true'] {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  box-shadow: 0 0 0 1px var(--color-accent);
+}
+
+.blogroll__opml-link {
+  color: var(--color-link);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.blogroll__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.blogroll__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  background: var(--color-line);
+  border: 1px solid rgba(50, 2, 31, 0.1);
+  border-radius: 0.75rem;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.blogroll__item:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-1px);
+}
+
+.blogroll__main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.blogroll__site-link {
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.blogroll__site-link:hover {
+  color: var(--color-link);
+  text-decoration: underline;
+}
+
+.blogroll__domain {
+  font-size: 0.82rem;
+  opacity: 0.72;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.blogroll__rss-link {
+  flex-shrink: 0;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  background: var(--color-page);
+  border: 1px solid rgba(50, 2, 31, 0.15);
+  color: var(--color-text);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+}
+
+.blogroll__rss-link:hover {
+  border-color: var(--color-accent);
+  color: var(--color-link);
+}
+
+@media (min-width: 768px) and (orientation: landscape) {
+  .blogroll__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+}

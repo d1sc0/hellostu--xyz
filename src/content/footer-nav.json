@@ -4,6 +4,7 @@
     { "label": "About", "url": "/about/" },
     { "label": "Posts", "url": "/posts/" },
     { "label": "Tags", "url": "/tags/" },
+    { "label": "Blogroll", "url": "/blogroll/" },
     { "label": "Contact", "url": "/contact/" }
   ]
 }

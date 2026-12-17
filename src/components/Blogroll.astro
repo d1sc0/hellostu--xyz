@@ -1,0 +1,203 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import '../styles/blogroll.css';
+
+interface Props {
+  category?: string;
+  opmlFile?: string;
+}
+
+interface BlogEntry {
+  title: string;
+  htmlUrl: string;
+  xmlUrl: string;
+  domain: string;
+}
+
+const {
+  category = 'Blogs',
+  opmlFile = 'src/data/subscriptions.opml',
+} = Astro.props;
+
+function decodeXmlEntities(value: string): string {
+  return value
+    .replace(/&amp;/g, '&')
+    .replace(/&apos;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>');
+}
+
+function getAttr(attrs: string, name: string): string {
+  const match = attrs.match(new RegExp(`${name}="([^"]*)"`, 'i'));
+  return match ? decodeXmlEntities(match[1]) : '';
+}
+
+function getDomain(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return url;
+  }
+}
+
+function parseOpmlCategory(xml: string, targetCategory: string): BlogEntry[] {
+  const escapedCategory = targetCategory.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const categoryRegex = new RegExp(
+    `<outline[^>]*\\b(?:text|title)="${escapedCategory}"[^>]*>([\\s\\S]*?)<\\/outline>`,
+    'i',
+  );
+  const categoryMatch = xml.match(categoryRegex);
+  if (!categoryMatch) return [];
+
+  const innerXml = categoryMatch[1];
+  const itemRegex = /<outline\s+([^>]+?)\s*\/?>/gi;
+  const entries: BlogEntry[] = [];
+
+  for (const match of innerXml.matchAll(itemRegex)) {
+    const attrs = match[1];
+    const title = getAttr(attrs, 'title') || getAttr(attrs, 'text');
+    const htmlUrl = getAttr(attrs, 'htmlUrl');
+    const xmlUrl = getAttr(attrs, 'xmlUrl');
+
+    if (title && htmlUrl) {
+      entries.push({
+        title,
+        htmlUrl,
+        xmlUrl,
+        domain: getDomain(htmlUrl),
+      });
+    }
+  }
+
+  return entries.sort((a, b) => a.title.localeCompare(b.title));
+}
+
+const fullPath = path.resolve(process.cwd(), opmlFile);
+const opmlXml = fs.existsSync(fullPath) ? fs.readFileSync(fullPath, 'utf8') : '';
+const blogs = parseOpmlCategory(opmlXml, category);
+const instanceId = `blogroll-${Math.random().toString(36).slice(2, 9)}`;
+---
+
+<section class="blogroll" id={instanceId} aria-label={`${category} blogroll`}>
+  <div class="blogroll__meta">
+    <p class="blogroll__count">
+      {blogs.length} {blogs.length === 1 ? 'blog' : 'blogs'} in my RSS reader
+    </p>
+    <div class="blogroll__controls" role="group" aria-label="Sort blogroll">
+      <span class="blogroll__sort-label">Sort:</span>
+      <button
+        type="button"
+        class="blogroll__sort-btn"
+        data-sort="az"
+        aria-pressed="true"
+      >
+        A–Z
+      </button>
+      <button
+        type="button"
+        class="blogroll__sort-btn"
+        data-sort="za"
+        aria-pressed="false"
+      >
+        Z–A
+      </button>
+      <button
+        type="button"
+        class="blogroll__sort-btn"
+        data-sort="domain"
+        aria-pressed="false"
+      >
+        Domain
+      </button>
+      <button
+        type="button"
+        class="blogroll__sort-btn"
+        data-sort="shuffle"
+        aria-pressed="false"
+      >
+        Shuffle
+      </button>
+    </div>
+  </div>
+
+  <ul class="blogroll__list">
+    {
+      blogs.map((blog) => (
+        <li
+          class="blogroll__item"
+          data-title={blog.title.toLowerCase()}
+          data-domain={blog.domain.toLowerCase()}
+        >
+          <div class="blogroll__main">
+            <a
+              class="blogroll__site-link"
+              href={blog.htmlUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {blog.title}
+            </a>
+            <span class="blogroll__domain">{blog.domain}</span>
+          </div>
+          {blog.xmlUrl && (
+            <a
+              class="blogroll__rss-link"
+              href={blog.xmlUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              title={`RSS feed for ${blog.title}`}
+              aria-label={`RSS feed for ${blog.title}`}
+            >
+              RSS
+            </a>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<script is:inline define:vars={{ instanceId }}>
+  (() => {
+    const root = document.getElementById(instanceId);
+    if (!root) return;
+
+    const list = root.querySelector('.blogroll__list');
+    const buttons = Array.from(root.querySelectorAll('.blogroll__sort-btn'));
+    if (!list || buttons.length === 0) return;
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-sort');
+        const items = Array.from(list.querySelectorAll('.blogroll__item'));
+
+        buttons.forEach((b) =>
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'),
+        );
+
+        if (mode === 'az') {
+          items.sort((a, b) =>
+            (a.dataset.title || '').localeCompare(b.dataset.title || ''),
+          );
+        } else if (mode === 'za') {
+          items.sort((a, b) =>
+            (b.dataset.title || '').localeCompare(a.dataset.title || ''),
+          );
+        } else if (mode === 'domain') {
+          items.sort((a, b) =>
+            (a.dataset.domain || '').localeCompare(b.dataset.domain || ''),
+          );
+        } else if (mode === 'shuffle') {
+          for (let i = items.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [items[i], items[j]] = [items[j], items[i]];
+          }
+        }
+
+        items.forEach((item) => list.appendChild(item));
+      });
+    });
+  })();
+</script>

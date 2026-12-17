@@ -1,0 +1,19 @@
+---
+import MarkdownPageLayout from '../layouts/MarkdownPageLayout.astro';
+import { getEntry, render } from 'astro:content';
+
+const blogroll = await getEntry('pages', 'blogroll');
+const { Content } = blogroll ? await render(blogroll) : { Content: null };
+const pageMeta = {
+  title: blogroll?.data.title || 'Blogroll',
+  description:
+    blogroll?.data.description ||
+    'A blogroll of blogs and personal sites followed by Stuart Mackenzie.',
+};
+---
+
+<MarkdownPageLayout frontmatter={blogroll?.data} pageMeta={pageMeta}>
+  <div class="blogroll-page-content">
+    {Content && <Content />}
+  </div>
+</MarkdownPageLayout>
