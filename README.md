@@ -17,6 +17,8 @@ A modern Astro v6 static site with Sveltia CMS, automated image generation, and 
 - Sveltia CMS for content editing
 - Native Photo Portfolio (`/photos`) with responsive masonry layout, dynamic build-time EXIF metadata extraction (`exifr`), and accessible lightbox modal
 - Build-time Raindrop.io bookmark, highlight, and collection integration (`<RaindropBookmarks />`) powering `/now` and the `/movies` masonry grid with decade filtering
+- OPML-powered Blogroll (`/blogroll`) parsed at build time from `src/data/subscriptions.opml` (`Blogs` category) with RSS links and client-side sorting (A-Z, Z-A, Domain, Shuffle)
+- Interactive `<VoiceReader />` MDX audio widget with multi-voice selector and pre-generated Gemini TTS `.mp3` tracks (`src/scripts/generate-post-audio.mjs`)
 - AI-driven semantic recommendation engine (Gemini embeddings + 3.5 Flash reasoning + MMR diversity + pirate easter egg mode)
 - Automated OG and preview image generation (Node + Puppeteer)
 - Modular, mobile-first CSS with a single desktop breakpoint

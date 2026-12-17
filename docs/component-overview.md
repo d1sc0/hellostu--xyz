@@ -4,6 +4,7 @@ This document gives a quick reference for all components in `src/components/` an
 
 ## Component Index
 
+- `src/components/Blogroll.astro`
 - `src/components/Breadcrumbs.astro`
 - `src/components/CategoryCards.astro`
 - `src/components/Footer.astro`
@@ -25,6 +26,7 @@ This document gives a quick reference for all components in `src/components/` an
 - `src/components/for_posts/RaindropBookmarks/RaindropBookmarks.astro`
 - `src/components/for_posts/StravaEmbed/StravaEmbed.astro`
 - `src/components/for_posts/VisitorMap/VisitorMap.astro`
+- `src/components/for_posts/VoiceReader/VoiceReader.astro`
 
 ---
 
@@ -716,6 +718,49 @@ Renders curated bookmarks, personal notes, tags, cover images, and saved text hi
 
 - Path: `src/components/for_posts/RaindropBookmarks/RaindropBookmarks.astro`
 - Last verified: 2026-10-20
+
+---
+
+## `Blogroll.astro`
+
+### Purpose
+
+Parses an OPML subscriptions export (`src/data/subscriptions.opml`) at build time and renders a sortable blogroll of sites in the specified OPML category (default `Blogs`), with direct RSS feed pills.
+
+### Core logic
+
+- Reads and parses `<outline>` items inside the matching `category` folder in the OPML file.
+- Sorts entries alphabetically by title at build time.
+- Includes client-side sort controls (`A-Z`, `Z-A`, `Domain`, `Shuffle`).
+
+### Props
+
+- `category?` (`string`, default `'Blogs'`) — OPML folder name to render.
+- `opmlFile?` (`string`, default `'src/data/subscriptions.opml'`) — Path to the OPML file.
+
+### Verified from source
+
+- Path: `src/components/Blogroll.astro`
+- Last verified: 2026-12-17
+
+---
+
+## `for_posts/VoiceReader/VoiceReader.astro`
+
+### Purpose
+
+Renders an interactive audio player with voice-selector buttons so readers can switch between pre-generated AI character voice recordings (`.mp3` files generated via `src/scripts/generate-post-audio.mjs`) of a post.
+
+### Props
+
+- `title?` (`string`, default `'Listen to this post'`) — Player header title.
+- `subtitle?` (`string`) — Helper text above the voice buttons.
+- `tracks` (`Array<{ id: string; label: string; description?: string; voice?: string; src: string }>`) — Audio track definitions.
+
+### Verified from source
+
+- Path: `src/components/for_posts/VoiceReader/VoiceReader.astro`
+- Last verified: 2026-12-17
 
 ---
 

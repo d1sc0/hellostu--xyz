@@ -44,6 +44,13 @@
   - Whitelist-based collection sync configured in `src/scripts/raindrop.config.mjs`.
   - Pulls bookmarks, personal Markdown notes, lowercase kebab-case tags, and text highlights at build time into `src/data/raindrop.json` using `RAINDROP_TOKEN`.
   - Gracefully falls back to cached `src/data/raindrop.json` when `RAINDROP_TOKEN` is absent.
+- **OPML Blogroll (`/blogroll`)**:
+  - Source file: `src/data/subscriptions.opml` (exported from Unread).
+  - Component: `src/components/Blogroll.astro` (`src/styles/blogroll.css`) parses the `Blogs` category at build time and renders a sortable list (A-Z, Z-A, Domain, Shuffle) with site links and RSS feed pills.
+  - Linked in footer navigation via `src/content/footer-nav.json`.
+- **VoiceReader & Post Audio (`src/components/for_posts/VoiceReader/VoiceReader.astro` & `src/scripts/generate-post-audio.mjs`)**:
+  - Generates `.mp3` audio readings for MDX posts via `gemini-3.8-flash-tts` and `ffmpeg` into `public/audio/<slug>/`.
+  - `<VoiceReader />` renders a voice-selector player (`src/styles/voice-reader.css`) for switching between pre-generated voice tracks.
 - `npm run build` runs Astro build only and copies all public/ assets to `dist/` for deployment.
 
 ## Best Practices
