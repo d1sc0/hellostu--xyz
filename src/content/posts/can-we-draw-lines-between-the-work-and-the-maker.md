@@ -3,7 +3,7 @@ title: 'Can We Draw Lines Between the Work and the Maker?'
 slug: can-we-draw-lines-between-the-work-and-the-maker
 draft: false
 pubDate: 2026-12-18T14:00:00
-category: Work
+category: Rest
 description: 'A few unsettled thoughts for the December 2026 IndieWeb Carnival on separating a work from its makers - from art and tech tools to public services you cannot opt out of.'
 tags:
   - indieweb
