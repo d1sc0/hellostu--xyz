@@ -215,9 +215,9 @@
       "justificationAlt": "Behold the grim visage of this captain attempting to jog back to fighting shape, propping me spyglass-box on a fence post to capture the agony 🏴‍☠️."
     },
     {
-      "id": "weeknote-the-uber",
-      "justification": "Turns out, you don't have to walk 46km to have memorable encounters with strangers. Sometimes a broken train line and a shared late-night cab ride will do the trick nicely 🚕.",
-      "justificationAlt": "Why walk when ye can press-gang five complete strangers into a cramped escape carriage? Come chart a course through broken rails, flattering portraits, and a hilarious, five-star social experiment 🏴‍☠️."
+      "id": "10-years-on-the-job",
+      "justification": "Speaking of major milestones, I took a moment to look back on a decade in public service consulting—magpieing skills from brilliant people and somehow hanging around long enough to become part of the furniture.",
+      "justificationAlt": "Rest your blistered boots, matey! Set sail through ten years of privateering in government waters, where I plundered shiny skills alongside the sharpest crew on the high seas ⚓."
     }
   ],
   "5-ablution": [
@@ -439,6 +439,23 @@
       "id": "curation-for-the-curious",
       "justification": "Ditching social photo feeds got me thinking about my broader media intake. I've been quietly swapping algorithmic recommendations for underground soul mixtapes, RSS feeds, and a much healthier digital diet.",
       "justificationAlt": "Toss those slop-filled corporate rations overboard, ye sea-dog! Come aboard and see how I reclaim the helm to hand-pick me own fine musical plunder and quiet digital feeds ⚓."
+    }
+  ],
+  "can-we-draw-lines-between-the-work-and-the-maker": [
+    {
+      "id": "weeknote-london-calling",
+      "justification": "Here's a candid look at a week spent facing down some office anxiety in London, surviving twelve ridiculous hours of train chaos, and finding quiet comfort in low-carbon web tinkering 🚆.",
+      "justificationAlt": "Cast off your heavy philosophy and set course for me perilous voyage into foggy London town, complete with cursed iron horses and glorious, cheesy spoils 🏴‍☠️."
+    },
+    {
+      "id": "curation-for-the-curious",
+      "justification": "I got thoroughly fed up with algorithmic slop recently, so I decided to rebuild my media diet around quiet RSS feeds, human music recommendations, and a bit of practical digital tinkering 🎧.",
+      "justificationAlt": "Toss those algorithmic sea monsters overboard and grab the helm! Chart a course with me to reclaim yer mind from digital noise and hoard only the finest, hand-picked treasure ⚓."
+    },
+    {
+      "id": "artificial-voices-fun-useful-terrifying",
+      "justification": "Take a listen to what happened when I tinkered with AI voice generation for a university prototype. It’s absurdly easy to build realistic characters, right up until the security implications start sinking in 🎧.",
+      "justificationAlt": "Set aside yer heavy moral compass and listen close! Me latest voyage conjures uncanny phantom voices out of thin air—a wondrous marvel for audiobooks, yet terrifying enough to shiver yer timbers 🏴‍☠️."
     }
   ],
   "changing-plans": [
